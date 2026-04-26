@@ -1,0 +1,447 @@
+/* ===== RESET E CONFIGURAÇÕES GLOBAIS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0f1e 0%, #0f172a 100%);
+    color: #e2e8f0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(90deg, #0f0f1a 0%, #1a1a2e 100%);
+    padding: 20px 40px;
+    border-bottom: 3px solid #ff4655;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+header > div img {
+    height: 60px;
+    width: auto;
+    filter: invert(100%);
+    transition: transform 0.3s;
+    padding: 5px 5px;
+}
+
+header > div img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== MENU DE NAVEGAÇÃO ALINHADO ===== */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+nav ul li a:hover {
+    background-color: #ff4655;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 70, 85, 0.3);
+}
+
+/* ===== MAIN / CONTEÚDO PRINCIPAL ===== */
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+/* Título principal */
+main h1 {
+    font-size: 3rem;
+    color: #ff4655;
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(255, 70, 85, 0.3);
+}
+
+/* Parágrafos */
+main p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Lista dentro do parágrafo (exploração) */
+main p ul {
+    margin: 15px 0 15px 35px;
+}
+
+main p li {
+    margin: 8px 0;
+}
+
+/* ===== LISTA DE EXPLORAÇÃO (FORA DO P) ===== */
+main ul {
+    background: rgba(255, 70, 85, 0.1);
+    border-left: 4px solid #ff4655;
+    padding: 20px 30px;
+    margin: 20px 0;
+    border-radius: 12px;
+    list-style-position: inside;
+}
+
+main ul li {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #cbd5e1;
+}
+
+main ul li::marker {
+    color: #ff4655;
+    font-weight: bold;
+}
+
+/* Destaque para a introdução */
+main p:first-of-type {
+    background: rgba(255, 70, 85, 0.08);
+    padding: 20px;
+    border-radius: 16px;
+    font-size: 1.05rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #0f0f1a;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+    border-top: 1px solid #ff4655;
+    color: #94a3b8;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+/* ===== CORREÇÃO PARA SEU HTML ESPECÍFICO ===== */
+
+/* Ajuste para a logo (seu HTML tem uma div com img) */
+main:first-of-type > div {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main:first-of-type > div img {
+    max-width: 200px;
+    border-radius: 12px;
+}
+
+/* Seu HTML tem dois <main>, isso ajusta o segundo */
+main:last-of-type {
+    margin-top: 0;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 15px 20px;
+    }
+    
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    nav ul li a {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    main h1 {
+        font-size: 2rem;
+        letter-spacing: 2px;
+    }
+    
+    main {
+        padding: 0 20px;
+    }
+    
+    main p {
+        font-size: 1rem;
+    }
+    
+    main ul {
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    nav ul li a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+    
+    main h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* ===== IMAGENS ===== */
+div img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+    display: inline-block;
+    border: 3px solid #ff4655;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+div img:hover {
+    transform: scale(1.05);
+    border-color: #ff8c42;
+    box-shadow: 0 8px 25px rgba(255, 70, 85, 0.4);
+}
+
+/* Imagens dentro da galeria */
+.galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #ff4655;
+    transition: all 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+    border-color: #ff8c42;
+}
+
+/* ===== TABELAS CORRIGIDAS ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: rgba(30, 30, 45, 0.9);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+th {
+    background: linear-gradient(135deg, #ff4655, #c71e2c);
+    color: white;
+    padding: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+td {
+    padding: 12px 15px;
+    border: 1px solid rgba(255, 70, 85, 0.2);
+    vertical-align: top;
+    color: #e0e0e0;
+}
+
+tr:hover {
+    background: rgba(255, 70, 85, 0.1);
+    transition: background 0.3s ease;
+}
+
+/* Primeira coluna da tabela (nomes dos agentes) */
+td:first-child {
+    font-weight: bold;
+    color: #ff8c42;
+    background: rgba(255, 140, 66, 0.05);
+}
+
+/* ===== PÁGINA DE LINKS ===== */
+.links-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.link-card {
+    background: rgba(30, 30, 45, 0.9);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 70, 85, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.link-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ff4655, #ff8c42);
+    transition: left 0.3s ease;
+}
+
+.link-card:hover::before {
+    left: 0;
+}
+
+.link-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff4655;
+    box-shadow: 0 10px 25px rgba(255, 70, 85, 0.2);
+}
+
+.link-icone {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.link-card h3 {
+    color: #ff4655;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    border: none;
+}
+
+.link-card p {
+    font-size: 0.9rem;
+    color: #b0b0b0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.link-botao {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff4655, #c71e2c);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+.link-botao:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 70, 85, 0.4);
+}
+
+/* Categorias de links */
+.categoria-links {
+    margin-top: 40px;
+}
+
+.categoria-links h2 {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Links externos estilo lista */
+.links-lista {
+    background: rgba(30, 30, 45, 0.7);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.links-lista ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.links-lista li {
+    margin-bottom: 12px;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 70, 85, 0.2);
+    transition: all 0.3s ease;
+}
+
+.links-lista li:hover {
+    background: rgba(255, 70, 85, 0.1);
+    padding-left: 15px;
+}
+
+.links-lista a {
+    color: #e0e0e0;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.links-lista a:hover {
+    color: #ff8c42;
+}
+
+
+
+.link-externo-icon {
+    width: 24px;
+    height: 24px;
+    background: #ff4655;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: white;
+}
+
+/* Badge de "Nova Janela" */
+.nova-janela-badge {
+    font-size: 0.7rem;
+    background: rgba(255, 70, 85, 0.2);
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-left: 10px;
+    color: #ff8c42;
+}
